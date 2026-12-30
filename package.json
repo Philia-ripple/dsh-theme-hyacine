@@ -1,0 +1,49 @@
+{
+  "name": "dsh-theme-hyacine",
+  "version": "0.22.2",
+  "type": "module",
+  "description": "虹隽晨昏 · 风堇主题。提供立绘与虹光背景、19 句问候、6 句思考语和樱粉风铃。切换动画可关闭，输入框聚焦时亮起虹光。",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "boot.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "INSTALL.md",
+    "NOTICE.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ]
+    }
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "theme",
+    "plugin",
+    "hyacine"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Philia-ripple/dsh-theme-hyacine.git"
+  },
+  "homepage": "https://github.com/Philia-ripple/dsh-theme-hyacine#readme",
+  "bugs": {
+    "url": "https://github.com/Philia-ripple/dsh-theme-hyacine/issues"
+  }
+}

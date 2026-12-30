@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="风堇主题">
+  <defs>
+    <linearGradient id="hy-pink" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#FFC9DD"/>
+      <stop offset="0.55" stop-color="#F2749F"/>
+      <stop offset="1" stop-color="#C9406F"/>
+    </linearGradient>
+    <linearGradient id="hy-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FCE3AC"/>
+      <stop offset="1" stop-color="#C4862A"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="32" cy="18" rx="15" ry="4.6" fill="none" stroke="url(#hy-gold)" stroke-width="2.4"/>
+  <circle cx="32" cy="38" r="17" fill="url(#hy-pink)"/>
+  <circle cx="32" cy="38" r="17" fill="none" stroke="#FFF9FB" stroke-width="2" opacity="0.9"/>
+  <circle cx="25" cy="33" r="2.2" fill="#FFF9FB" opacity="0.85"/>
+  <path d="M44 41c2.6.6 4.2 2.2 4.8 4.8-2.6-.6-4.2-2.2-4.8-4.8z" fill="#C9F2F5"/>
+  <path d="M49 11l1.7 4 4 1.7-4 1.7-1.7 4-1.7-4-4-1.7 4-1.7z" fill="#FFE9A8"/>
+</svg>

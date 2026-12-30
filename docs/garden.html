@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; form-action 'none'; base-uri 'none'">
+  <title>虹隽晨昏 · 在庭院里试一试</title>
+  <link rel="stylesheet" href="garden.css">
+</head>
+<body>
+  <main data-phase="hero">
+    <div data-conversation-scroll>
+      <div data-composer-seat>
+        <div class="demo_headline">
+          <div class="demo_titleGroup">
+            <span class="fallback">要去我的庭院坐坐吗？</span>
+          </div>
+        </div>
+        <div data-composer-card>
+          <textarea maxlength="140" rows="2" aria-label="体验输入框的虹光描边，文字只留在本页" placeholder="点一下，看看输入框的虹光…" spellcheck="false" autocomplete="off"></textarea>
+          <div class="foot">
+            <span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 10V7a6 6 0 0 1 12 0v3M5 10h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1ZM12 14v3"/></svg>仅在本页预览，不会发送</span>
+            <button id="clear" type="button" hidden>清空</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="garden.js"></script>
+  <script src="../client.js"></script>
+</body>
+</html>

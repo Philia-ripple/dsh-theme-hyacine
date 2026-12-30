@@ -1,0 +1,12 @@
+# 虹隽晨昏 · 风堇主题 —— 把主题插件挂进 Web 客户端
+#
+# 1) insert 本插件：宿主 ui-theme 提供 ctx.theme，本插件在浅色下叠加 --dsw-* token 层；
+# 2) 关掉官方品牌包，把 sidebar.brand.mark / name 两个 single 插槽让给风堇的品牌位。
+#    主题关闭（?hyacine=off）时组件会退回官方 FishLogo / BrandWordmark。
+- insert:
+    - id: theme-hyacine
+      name: 'dsh-theme-hyacine'
+
+- id: ui-brand-official
+  name: '@deepseek-ai/dsh-client-ui-brand-official'
+  disabled: true

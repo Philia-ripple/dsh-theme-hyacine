@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 216 62" width="216" height="62" role="img" aria-label="下载主题 ZIP">
+  <title>下载主题 ZIP</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".8">
+      <stop stop-color="#c03665"/><stop offset="1" stop-color="#9a1944"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="214" height="60" rx="30" fill="url(#bg)" stroke="#ad2854" stroke-width="1.5"/>
+  <g fill="white" color="white">
+    <path transform="translate(22 17) scale(1.13)" d="M12 3v12m-5-5 5 5 5-5M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="129" y="39" text-anchor="middle" font-family="Segoe UI, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" font-size="23" letter-spacing="1">下载主题 ZIP</text>
+  </g>
+</svg>
